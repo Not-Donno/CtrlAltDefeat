@@ -73,7 +73,7 @@ export default function Index() {
             },
           },
         ],
-        { compress: 1, format: SaveFormat.JPEG, base64: true },,
+        { compress: 1, format: SaveFormat.JPEG, base64: true },
       );
 
       setStatus("Running AI analysis...");
@@ -92,7 +92,7 @@ export default function Index() {
         router.push({
           pathname: "/preview",
           params: {
-            uri: cropped.uri,// ✅ send cropped URI to preview
+            uri: cropped.uri, // ✅ send cropped URI to preview
             score: String(score),
           },
         });
@@ -214,4 +214,3 @@ const styles = StyleSheet.create({
     fontSize: 11,
   },
 });
-
