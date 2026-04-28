@@ -1,55 +1,96 @@
-<<<<<<< HEAD
-# Welcome to your Expo app 👋
+# CtrlAltDefeat's KYC AI Scanner
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+An AI-powered backend-focused solution built for the **eSewa x WWF Hackathon 2026**.
 
-## Get started
+## 🏆 Challenge
 
-1. Install dependencies
+**Challenge 2: Real-Time KYC Document Quality Detection**
 
-   ```bash
-   npm install
-   ```
+---
 
-2. Start the app
+## 🚀 Overview
 
-   ```bash
-   npx expo start
-   ```
+CtrlAltDefeat's KYC AI Scanner is designed to **analyze and evaluate the quality of KYC documents in real time**.  
+It ensures that uploaded identity documents meet the required standards for verification, reducing manual effort and improving onboarding efficiency.
 
-In the output, you'll find options to open the app in a
+This project focuses primarily on **backend processing and AI-driven validation**, delivering fast and reliable document quality assessment.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## ✨ Key Features
 
-## Get a fresh project
+- 📄 **Real-Time Document Quality Detection**  
+  Instantly evaluates uploaded KYC documents.
 
-When you're ready, run:
+- 🤖 **AI-Based Analysis**  
+  Assesses clarity, completeness, and usability of documents.
 
-```bash
-npm run reset-project
-```
+- ⚡ **Fast Backend Processing**  
+  Optimized for speed and scalability.
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+- 🔍 **Quality Checks Include**
+  - Blur detection
+  - Lighting and brightness analysis
+  - Document completeness
+  - Noise and distortion detection
 
-## Learn more
+- 🔐 **Secure Data Handling**  
+  Designed with sensitive KYC data considerations.
 
-To learn more about developing your project with Expo, look at the following resources:
+---
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## 🛠️ Tech Focus
 
-## Join the community
+This project is **backend-heavy**, focusing on:
 
-Join our community of developers creating universal apps.
+- API development
+- Image processing
+- AI/ML integration
+- Data validation pipelines
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
-=======
-# CtrlAltDefeat
-Hackthon
->>>>>>> ffe26d0da8cff1e73a0ff19762a05f6828a78e4a
+---
+
+## ⚙️ How It Works
+
+1. User uploads a KYC document
+2. Backend receives and processes the file
+3. System analyzes:
+   - Image clarity
+   - Lighting conditions
+   - Document completeness
+4. Returns a **quality result** (Valid / Needs Improvement / Reject)
+5. System or frontend provides feedback to the user
+
+---
+
+## 🧪 Usage
+
+1. Upload a document through API or interface
+2. System processes the file
+3. AI evaluates document quality
+4. Returns validation result with feedback
+
+---
+
+## 🎯 Objectives
+
+- Automate KYC document quality verification
+- Reduce manual workload
+- Improve onboarding speed
+- Provide instant feedback on document issues
+
+---
+
+## ⚠️ Disclaimer
+
+This project was developed for a hackathon and is intended for **educational and demonstration purposes only**.  
+Further improvements are required for production use, especially for compliance and security.
+
+---
+
+## 👨‍💻 Team
+
+- Abhinav Singh
+- Rojin Karki
+
+---
