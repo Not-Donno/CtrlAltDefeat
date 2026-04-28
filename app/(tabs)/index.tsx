@@ -118,7 +118,7 @@ export default function Index() {
       />
 
       <View style={styles.overlay}>
-        <Text style={styles.title}>KYC AI SCANNER</Text>
+        <Text style={styles.title}>CtrlAltDefeat's KYC AI SCANNER</Text>
 
         <View style={styles.frame} />
 

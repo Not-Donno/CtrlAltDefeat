@@ -7,7 +7,7 @@ export default function Preview() {
   return (
     <View style={{ flex: 1, backgroundColor: "black" }}>
       <Text style={{ color: "white", marginTop: 60, textAlign: "center" }}>
-        AI Approved Document
+        Your Document is Approved!
       </Text>
       <Text style={{ color: "#00e5ff", textAlign: "center", marginTop: 10 }}>
         Score: {score}/100
